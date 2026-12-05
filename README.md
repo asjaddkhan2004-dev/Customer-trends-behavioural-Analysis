@@ -21,9 +21,9 @@ The goal of this project is to simulate a corporate-grade end-to-end data analyt
 ## 🛠️ How to Use This Project
 
 1. **Clone the repository**
-   ```bash
+  
 https://github.com/asjaddkhan2004-dev/Customer-trends-behavioural-Analysis.git
-   ```
+
 2. **Open Customer_Shopping_Behavior_Analysis.ipynb notebook**
 
     This file contains:
