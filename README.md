@@ -61,8 +61,8 @@ https://github.com/asjaddkhan2004-dev/Customer-trends-behavioural-Analysis.git
 
 
 ## 👨‍💻 About the Author
-Hey, I’m Mohammad Asja khan, a business Analyst fresher.
-I break down complex data topics into simple, practical content that actually helps you land a job.
+Hey, I’m Mohammad Asjad khan, a Data & business Analyst fresher.
+
 
 
 
